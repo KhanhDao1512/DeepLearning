@@ -1,0 +1,7 @@
+{
+  "model": "luong",
+  "best_epoch": 16,
+  "best_dev_rouge_l": 0.3867196720200405,
+  "test_rouge_l": 0.4003079921808408,
+  "checkpoint": "/mnt/lab4/checkpoints/luong/best_model.pth"
+}

@@ -1,0 +1,7 @@
+{
+  "model": "baseline",
+  "best_epoch": 7,
+  "best_dev_rouge_l": 0.33568653317365305,
+  "test_rouge_l": 0.34264779366128056,
+  "checkpoint": "/mnt/lab4/checkpoints/baseline/best_model.pth"
+}
