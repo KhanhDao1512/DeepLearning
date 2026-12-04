@@ -1,0 +1,7 @@
+{
+  "model": "bahdanau",
+  "best_epoch": 17,
+  "best_dev_rouge_l": 0.4085982743953821,
+  "test_rouge_l": 0.4237383250534075,
+  "checkpoint": "/mnt/lab4/checkpoints/bahdanau/best_model.pth"
+}

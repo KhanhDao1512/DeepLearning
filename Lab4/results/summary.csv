@@ -1,0 +1,4 @@
+﻿model,best_epoch,best_dev_rouge_l,test_rouge_l,checkpoint_local
+baseline,7,0.33568653317365305,0.34264779366128056,results\baseline\best_model.pth
+bahdanau,17,0.4085982743953821,0.4237383250534075,results\bahdanau\best_model.pth
+luong,16,0.3867196720200405,0.4003079921808408,results\luong\best_model.pth
